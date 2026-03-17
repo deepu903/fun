@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
-import { MessageSquare, Send, X, Bot, Sparkles, User, Minus, Maximize2 } from 'lucide-react'
+import { Send, X, Sparkles, Minus, Maximize2 } from 'lucide-react'
 
 interface Message {
   id: string

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Plus, Search, Filter, BookOpen, ChevronRight, MoreVertical, Wallet, Landmark, CreditCard, TrendingUp, TrendingDown, Layers } from 'lucide-react'
+import { Plus, Search, BookOpen, MoreVertical, Wallet, CreditCard, TrendingUp, TrendingDown, Layers } from 'lucide-react'
 
 const accountTypes = ['All', 'Bank', 'Credit Card', 'Assets', 'Liabilities', 'Equity', 'Revenue', 'Expenses']
 
@@ -25,7 +25,7 @@ export function ChartOfAccounts() {
           </h1>
           <p className="text-gray-500 text-sm mt-1">Full chart of accounts with 220 pre-configured accounts.</p>
         </div>
-        <button className="px-4 py-2 bg-blue-600 text-gray-900 border border-blue-600 rounded-xl text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm flex items-center gap-2 text-xs font-bold shadow-sm">
+        <button className="btn-primary">
           <Plus size={14} /> Add New Account
         </button>
       </div>

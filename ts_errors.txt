@@ -1,0 +1,5 @@
+﻿src/components/shared/AIChatbot.tsx(2,29): error TS6133: 'User' is declared but its value is never read.
+src/pages/accountant/FilingCompliances.tsx(2,59): error TS6133: 'Calendar' is declared but its value is never read.
+src/pages/masterdata/ChartOfAccounts.tsx(2,24): error TS6133: 'Filter' is declared but its value is never read.
+src/pages/masterdata/ChartOfAccounts.tsx(2,42): error TS6133: 'ChevronRight' is declared but its value is never read.
+src/pages/masterdata/ChartOfAccounts.tsx(2,78): error TS6133: 'Landmark' is declared but its value is never read.

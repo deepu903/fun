@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Plus, Search, Filter, MoreVertical, ShieldCheck, Calendar, DownloadCloud, Clock, AlertCircle } from 'lucide-react'
+import { Plus, Search, Filter, MoreVertical, ShieldCheck, DownloadCloud, Clock, AlertCircle } from 'lucide-react'
 
 const filings = [
   { id: 'FL-301', title: 'GST Monthly Return (GSTR-3B)', type: 'Tax', frequency: 'Monthly', dueDate: '20 Mar 2026', status: 'Pending' },
@@ -22,10 +22,10 @@ export function FilingCompliances() {
           <p className="text-gray-500 text-sm mt-1">Track statutory returns and regulatory deadlines effortlessly.</p>
         </div>
         <div className="flex gap-3">
-          <button className="px-4 py-2 bg-white text-gray-700 border border-gray-200 rounded-xl text-sm font-semibold hover:bg-gray-50 transition-colors shadow-sm flex items-center gap-2">
+          <button className="btn-secondary">
             <DownloadCloud size={14} /> Export
           </button>
-          <button className="px-4 py-2 bg-blue-600 text-white border border-blue-600 rounded-xl text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm flex items-center gap-2">
+          <button className="btn-primary">
             <Plus size={14} /> New Filing
           </button>
         </div>

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Plus, Trash2, Save, Send, Paperclip, Truck, Percent, AlertCircle, ChevronDown, Calendar, User, FileText } from 'lucide-react'
 
 export function NewSalesReceipt() {
@@ -27,10 +28,10 @@ export function NewSalesReceipt() {
           <p className="text-gray-500 text-sm mt-1">Configure professional invoices with automated tax and fee calculations.</p>
         </div>
         <div className="flex gap-3">
-          <button className="px-4 py-2 bg-white text-gray-700 border border-gray-200 rounded-xl text-sm font-semibold hover:bg-gray-50 transition-colors shadow-sm flex items-center gap-2 text-xs font-bold">
+          <button className="btn-secondary">
             <Save size={14} /> Save as Draft
           </button>
-          <button className="px-4 py-2 bg-blue-600 text-gray-900 border border-blue-600 rounded-xl text-sm font-semibold hover:bg-blue-700 transition-colors shadow-sm flex items-center gap-2 text-xs font-bold shadow-sm">
+          <button className="btn-primary">
             <Send size={14} /> Finalize & Send
           </button>
         </div>
@@ -105,7 +106,7 @@ export function NewSalesReceipt() {
                   </tr>
                 </thead>
                 <tbody>
-                  {items.map((it, idx) => (
+                  {items.map((it, idx: number) => (
                     <tr key={it.id} className="border-b border-gray-100 hover:bg-gray-50 transition-colors group">
                       <td className="px-6 py-4">
                         <input 
